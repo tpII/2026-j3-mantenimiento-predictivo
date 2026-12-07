@@ -1,0 +1,32 @@
+{
+  "remover_dc": true,
+  "escala": 2.719456911087036,
+  "muestras": 256,
+  "paso": 128,
+  "fs_hz": 1000.0,
+  "dt_ventana_s": 0.128,
+  "canales": 3,
+  "sensor": "giroscopio",
+  "columnas": [
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "clases": [
+    "0: Apagado",
+    "1: Normal",
+    "2: Anomalo"
+  ],
+  "clase_anomalo": 2,
+  "entrada_scale": 0.07426787912845612,
+  "entrada_zero_point": -14,
+  "predictivo": {
+    "metodo": "ewma_tendencia",
+    "ewma_alpha": 0.25,
+    "ventana_tendencia": 5,
+    "umbral_simple": 0.65,
+    "umbral_ewma": 0.5,
+    "umbral_pendiente_s": 0.05,
+    "umbral_ewma_anticipo": 0.3
+  }
+}
